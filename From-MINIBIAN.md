@@ -1,4 +1,4 @@
-    apt-get install -y raspi-config nano sudo htop screen  
+    apt-get install -y raspi-config nano sudo htop screen curl 
     adduser avstaff  
     usermod -a -G sudo avstaff  
     usermod -a -G dialout avstaff  
